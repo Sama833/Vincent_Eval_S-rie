@@ -18,6 +18,8 @@ nav a{color:#fff;padding:8px;text-decoration:none}
 nav a:hover,nav a[aria-current="page"]{background:#204c73;border-radius:4px}
 nav a i{margin-right:6px}nav a i,summary i{vertical-align:-.05em}
 summary i{margin-right:5px}
+nav li{display:flex;align-items:center}
+nav a,nav button{font-family:Arial,sans-serif;font-size:16px;font-weight:400;line-height:1.2}
 
 main{max-width:1400px;margin:30px auto;padding:0 30px}
 section{margin-bottom:28px}
